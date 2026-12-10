@@ -1,20 +1,20 @@
 {
-  "name": "screenman",
-  "package": "screenman",
-  "version": "1.0.0",
-  "title": "مكتبة screenman للغة APL",
-  "description": "مكتبة screenman للغة APL. كلمات عربية للغة APL تلف حزمة screenman.",
-  "entry": "screenman_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "screenman"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "screenman"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-screenman"
+ "name": "screenman",
+ "package": "screenman",
+ "version": "1.0.0",
+ "title": "مكتبة screenman للغة APL",
+ "description": "ضبط شاشات متعددة عبر EDID بأسماء عربية: التخطيطات والإعداد.",
+ "entry": "screenman_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "screenman"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "screenman"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-screenman"
 }
